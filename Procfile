@@ -1,0 +1,1 @@
+web: cd EVChargingAPI && dotnet EVChargingAPI.dll --urls http://*:$PORT

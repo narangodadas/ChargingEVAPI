@@ -1,0 +1,11 @@
+{
+  "name": "EV Charging API",
+  "description": ".NET API for EV Charging Mobile App",
+  "repository": "https://github.com/yourusername/EVChargingAPI",
+  "keywords": ["aspnet", "core", "mongodb"],
+  "buildpacks": [
+    {
+      "url": "https://github.com/jincod/dotnetcore-buildpack"
+    }
+  ]
+}
